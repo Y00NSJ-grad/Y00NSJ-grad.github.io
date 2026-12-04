@@ -11,6 +11,7 @@ nav_order: 3
 
 ### Application
 
-#### *추후 공개*
+#### _추후 공개_
+
 - Application Date: 2026. 08. 04
-- Application No.: *TBD*
+- Application No.: _TBD_

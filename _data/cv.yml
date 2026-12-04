@@ -24,7 +24,7 @@ cv:
       - institution: Sookmyung Women's University
         location: Seoul, South Korea
         area: Computer Science
-        studyType: MS
+        studyType: M.S.
         start_date: 2026
         # end_date:
         # highlights:
@@ -32,7 +32,7 @@ cv:
       - institution: Sookmyung Women's University
         location: Seoul, South Korea
         area: Computer Science
-        studyType: BS
+        studyType: B.S.
         start_date: 2019
         end_date: 2026
         highlights:
@@ -119,7 +119,7 @@ cv:
           - Soohyun Park
         publisher: 2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)
         releaseDate: 2026-09-09
-        # url: TBD
+        url: https://doi.org/10.1109/VTC2026-Fall68024.2026.11758386
         # summary:
 
       - title: 강화학습 기반 고급 AI 융합 UAV 궤적·전력·빔포밍 최적화 동향 및 공동 최적화 제안
@@ -129,7 +129,7 @@ cv:
         publisher: 2025 대한전자공학회 추계학술대회
         releaseDate: 2025-11-30
         url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12551326
-        summary:
+        #summary:
 
     # Skills:
     #   - name: Physics
