@@ -87,7 +87,7 @@ cv:
     #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
     #       - "Men of the year 2014 by Time magazine"
 
-    # Awards:
+    Awards:
     #   - title: Nobel Prize in Physics
     #     authors:
     #       - "Royal Swedish Academy of Sciences"
@@ -95,13 +95,12 @@ cv:
     #     awarder: Royal Swedish Academy of Sciences
     #     url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
     #     summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-    #   - title: Max Planck Medal
-    #     authors:
-    #       - "German Physical Society"
-    #     date: 2029
-    #     awarder: German Physical Society
-    #     summary: Awarded for outstanding scientific achievement
+      - title: Bronze Prize
+        authors:
+          - "Student Paper Contest (SPC)"
+        date: 2026-12-05
+        awarder: IEEE Seoul Section
+        summary: In recognition of outstanding research achievement, technical originality, and exceptional presentation.
 
     Publications:
       - title: Selective Aggregation for Quantum Federated Learning with Dynamic QNN Architecture
